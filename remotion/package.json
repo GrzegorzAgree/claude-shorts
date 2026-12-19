@@ -19,5 +19,9 @@
   "devDependencies": {
     "@types/react": "^19.0.0",
     "typescript": "^5.5.0"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.1",
+    "ws": "8.23.0"
   }
 }
